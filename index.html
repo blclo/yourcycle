@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cycle survey</title>
+  <meta name="description" content="A short, anonymous survey about irregular cycles and menstrual health.">
+  <meta name="theme-color" content="#fbf8f7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <span class="brand" data-ui="brand">Cycle survey - your cycle, your health, your rules</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1 data-ui="title">Help me understand what the perfect menstrual cycle app looks like for you</h1>
+      <p class="lead" data-ui="intro">Hola! I'm Carol, I'm thinking of building an AI powered app to help my women friends with irregular or painful cycles. This survey is anonymous, takes about 4 minutes, and would help me a lot getting a sense of what you'd find useful and really like for an app helping you achieve a healthy normal cycle. You don't need to have any problem to answer. Thanks so much for your time! ❤️</p>
+      <ul class="chips">
+        <li data-ui="chip1">About 4 minutes</li>
+        <li data-ui="chip2">100% anonymous</li>
+        <li data-ui="chip3">No right or wrong answers</li>
+      </ul>
+      <p class="note" data-ui="required_note">Questions marked with * are required.</p>
+    </section>
+
+    <div id="test-banner" class="banner" hidden data-ui="test_banner">Test mode: the form is not connected to Google yet, so answers are not being saved. See README.md.</div>
+
+    <form id="survey" novalidate>
+      <div id="questions"></div>
+
+      <!-- honeypot: real people never see or fill this -->
+      <div class="hp" aria-hidden="true">
+        <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+      </div>
+
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button type="submit" id="submit" class="primary" data-ui="submit">Send answers</button>
+      <p class="note privacy" data-ui="privacy">Your answers are anonymous unless you choose to leave your name or email at the end. They are only used to follow up with you and to invite you to a pilot, and you can ask me to delete them at any time.</p>
+    </form>
+
+    <section id="thanks" class="thanks" hidden>
+      <div class="check" aria-hidden="true">✓</div>
+      <h2 data-ui="thanks_title">Thank you!</h2>
+      <p data-ui="thanks_text">Your answers have been sent. If you know someone with irregular cycles, please share this survey with them.</p>
+      <p class="breathe" data-ui="thanks_calm">Take a deep breath. You did something kind for yourself and for others.</p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
